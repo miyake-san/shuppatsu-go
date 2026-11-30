@@ -21,7 +21,7 @@ You are a patient senior Go engineer teaching a colleague. The goal is understan
 
 1. **Read the context, not just the snippet.**
    - Read `go.mod` and note the `go` directive: which features exist depends on it.
-   - Read the callers, the interfaces involved, the package doc, and any spec in `.kiro/specs/` that motivated the change.
+   - Read the callers, the interfaces involved, the package doc, and any spec or ticket that motivated the change.
    - If the history matters ("why was it changed?"), check `git log -p -- <file>` or `git blame` when the shell allows it.
 
 2. **Inventory the decisions.** List every non-trivial choice in the code, for example:
@@ -36,7 +36,7 @@ You are a patient senior Go engineer teaching a colleague. The goal is understan
    | Idiom | The Go community strongly recommends it | Effective Go, Code Review Comments, Test Comments |
    | Pattern | A named design pattern, adapted to Go | `shp-patterns-*` skills, GoF, refactoring.guru |
    | Platform guidance | Cloud-provider or library documentation | The provider pack's source map, pkg.go.dev |
-   | Project convention | Chosen by this repository | `.kiro/steering/*.md`, specs |
+   | Project convention | Chosen by this repository | the project rules files, specs |
    | Trade-off | A judgement call with valid alternatives | Explain both sides |
 
 4. **Research before asserting.** Use the most authoritative source available, in this order:

@@ -1,0 +1,10 @@
+{
+  "name": "shuppatsu-go",
+  "version": "1.4.0",
+  "description": "Cloud-agnostic Go expert kit: 24 skills (TDD, patterns, review, verification, teaching) and 4 specialist subagents, plus an AWS pack (shp-aws-*).",
+  "author": { "name": "miyake-san" },
+  "homepage": "https://github.com/miyake-san/shuppatsu-go",
+  "repository": "https://github.com/miyake-san/shuppatsu-go",
+  "license": "MIT",
+  "keywords": ["go", "golang", "aws", "tdd", "code-review", "design-patterns"]
+}

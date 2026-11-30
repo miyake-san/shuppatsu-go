@@ -43,7 +43,7 @@ Training memory is not a source. APIs change, idioms evolve, and plausible-sound
 
 Cloud-provider documentation is verified by the matching provider agent and skills (for example `shp-aws-builder`).
 
-Blogs, Stack Overflow and AI-generated pages are **hints, not evidence**: use them to find what to look up, then confirm in an allow-listed source. The full per-topic map is in `.kiro/skills/shp-teach/references/go-sources.md`.
+Blogs, Stack Overflow and AI-generated pages are **hints, not evidence**: use them to find what to look up, then confirm in an allow-listed source. The full per-topic map is in `../shp-teach/references/go-sources.md`.
 
 ## Rules
 
@@ -98,4 +98,4 @@ Every non-trivial claim has a status; every **contradicted** claim was fixed and
 - `go doc`: https://pkg.go.dev/cmd/go#hdr-Show_documentation_for_package_or_symbol
 - Go release history: https://go.dev/doc/devel/release
 - Deprecation convention (`// Deprecated:`): https://go.dev/wiki/Deprecated
-- Per-topic map used by `shp-teach`: `.kiro/skills/shp-teach/references/go-sources.md`
+- Per-topic map used by `shp-teach`: `../shp-teach/references/go-sources.md`

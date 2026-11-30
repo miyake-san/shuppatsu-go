@@ -16,7 +16,7 @@ Load only the skills the current phase needs (progressive disclosure). Do not lo
 
 | Phase | Situation | Load |
 |---|---|---|
-| Define | New feature, unclear requirements | Kiro specs (`requirements.md`, `design.md`, `tasks.md`); record decisions with `shp-adr` |
+| Define | New feature, unclear requirements | Specs (`requirements.md`, `design.md`, `tasks.md`, as in Kiro specs); record decisions with `shp-adr` |
 | Design | Choosing structure or a pattern | `shp-patterns-select` first, then the matching `shp-patterns-*` |
 | Design | Exported API, HTTP endpoint, event schema | `shp-api-design` |
 | Build | Implementing any behaviour | `shp-incremental-build` + `shp-tdd` |

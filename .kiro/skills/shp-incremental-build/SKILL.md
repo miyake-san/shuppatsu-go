@@ -1,6 +1,6 @@
 ---
 name: shp-incremental-build
-description: Deliver Go changes as thin vertical slices - each slice compiles, passes tests and is committed before the next starts - with scope discipline and a change-size budget. Use when implementing a Kiro spec task, any change touching more than one file, a large refactor, a feature behind a flag, or whenever a task feels too big to land in one step.
+description: Deliver Go changes as thin vertical slices - each slice compiles, passes tests and is committed before the next starts - with scope discipline and a change-size budget. Use when implementing a spec task, any change touching more than one file, a large refactor, a feature behind a flag, or whenever a task feels too big to land in one step.
 license: MIT
 metadata:
   kit: shuppatsu-go
@@ -30,7 +30,7 @@ Big-bang changes hide bugs and make review impossible. Build in slices that each
 | n+1 | Hardening: timeouts, error paths, idempotency, observability (`shp-observability`, `shp-patterns-resilience`) |
 | last | Docs: README or ADR if a decision was made (`shp-adr`) |
 
-When working from Kiro specs, map one `tasks.md` task to one or more slices; never start a task whose predecessor is red.
+When working from specs (for example Kiro `tasks.md`), map one task to one or more slices; never start a task whose predecessor is red.
 
 ## Rolling out risky changes
 

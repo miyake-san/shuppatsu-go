@@ -141,6 +141,17 @@ Agent and skill names from v1.1.0 and v1.2.0 above that contain `aws-go` were re
 | Agents | `shp-go-expert` loads no provider skills and has no cloud CLI rules; `shp-go-mentor` and `shp-go-reviewer` load a provider pack only when the code uses that provider; `shp-aws-builder` documents its place as one provider pack |
 | Router | `shp-router` explains the Go set plus per-provider packs (`shp-gcp-*`, `shp-azure-*` can be added later without touching the Go set) |
 
+### What changed in v1.4.0 (multi-harness, single source of truth)
+
+| Area | Change |
+|---|---|
+| Source of truth | Skills moved from `.kiro/skills/` to `skills/` at the repo root (Agent Skills format, read as-is by `npx skills add`, the Claude Code plugin, Antigravity, Kiro, Codex, Cursor, Gemini CLI). `.kiro/skills/` is now a generated copy so the repo still works as a Kiro template |
+| AWS conventions | `shp-aws-conventions` changed from Kiro auto steering to a skill (24 skills in total); the steering file was removed |
+| Neutral wording | Skills no longer point at `.kiro/` paths; Kiro specs are mentioned as one example of "your spec or ticket" |
+| New files | `AGENTS.md` (always-on essentials for any agent), `.claude-plugin/plugin.json` and `marketplace.json` (repo is both a Claude Code marketplace and plugin), generated `agents/` (Claude Code subagents) |
+| Build | `scripts/build.py` replaces the manual zip commands: syncs `.kiro/skills`, generates `agents/`, rebuilds the Kiro zips and the new `dist/shuppatsu-go-kit-claude-antigravity.zip`; `--check` fails when generated files are stale |
+| Research | `npx skills add` (vercel-labs/skills) per-agent paths; Antigravity reads `.agents/skills` and `~/.gemini/config/skills` (legacy `.agent/` still accepted); Claude Code reads `AGENTS.md` only without a `CLAUDE.md`; plugins cannot ship rules |
+
 ## 4. Primary documentation used to write the kit
 
 | Topic | Link |

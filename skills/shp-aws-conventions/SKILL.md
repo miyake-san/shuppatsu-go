@@ -1,7 +1,10 @@
 ---
-inclusion: auto
 name: shp-aws-conventions
 description: AWS conventions for Go code - AWS SDK for Go v2, Lambda handlers, IAM, configuration, retries and observability. Use when code imports aws-sdk-go-v2 or aws-lambda-go, or when writing IaC (SAM, CDK, Terraform) for a Go service.
+license: MIT
+metadata:
+  kit: shuppatsu-go
+  version: "1.4.0"
 ---
 
 # AWS + Go conventions (shuppatsu-go kit)
