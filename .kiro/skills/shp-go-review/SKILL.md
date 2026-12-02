@@ -1,6 +1,6 @@
 ---
 name: shp-go-review
-description: Structured code review checklist for Go changes - correctness, error handling, context and concurrency, API design, tests, security, performance, cloud SDK usage and spec compliance - with severity-ranked findings. Use when asked to review a diff, a PR, a file, or the output of a Kiro spec task, or before committing Go code. Reports findings; it does not rewrite code unless asked.
+description: Structured code review checklist for Go changes - correctness, error handling, context and concurrency, API design, tests, security, performance, cloud SDK usage and spec compliance - with severity-ranked findings. Use when asked to review a diff, a PR, a file, or the output of a spec task, or before committing Go code. Reports findings; it does not rewrite code unless asked.
 license: MIT
 metadata:
   kit: shuppatsu-go
@@ -11,7 +11,7 @@ metadata:
 
 ## Workflow
 
-1. **Scope.** Identify the change: `git diff` (or `git diff --staged`), the files the user named, or the files touched by the last spec task. Read the related spec (`.kiro/specs/<feature>/`) to know the intended behaviour.
+1. **Scope.** Identify the change: `git diff` (or `git diff --staged`), the files the user named, or the files touched by the last spec task. Read the related spec (spec folder or ticket) to know the intended behaviour.
 2. **Run the cheap checks first** (skip any tool that is not installed and say so):
    - `gofmt -l .` (must print nothing)
    - `go vet ./...`

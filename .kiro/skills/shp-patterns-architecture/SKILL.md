@@ -1,6 +1,6 @@
 ---
 name: shp-patterns-architecture
-description: Application architecture patterns for Go services - hexagonal (ports and adapters), clean architecture layering mapped to Go packages, repository, service layer, dependency injection by constructor, unit of work, CQRS-lite and domain events. Use when designing a new service or feature, writing design.md in a Kiro spec, deciding package boundaries, or when the user asks where code should live and why.
+description: Application architecture patterns for Go services - hexagonal (ports and adapters), clean architecture layering mapped to Go packages, repository, service layer, dependency injection by constructor, unit of work, CQRS-lite and domain events. Use when designing a new service or feature, writing a design document, deciding package boundaries, or when the user asks where code should live and why.
 license: MIT
 metadata:
   kit: shuppatsu-go

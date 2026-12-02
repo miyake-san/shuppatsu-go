@@ -1,0 +1,11 @@
+{
+  "name": "shuppatsu-go",
+  "owner": { "name": "miyake-san" },
+  "plugins": [
+    {
+      "name": "shuppatsu-go",
+      "source": "./",
+      "description": "Cloud-agnostic Go expert kit: 24 skills and 4 specialist subagents, plus an AWS pack (shp-aws-*)."
+    }
+  ]
+}

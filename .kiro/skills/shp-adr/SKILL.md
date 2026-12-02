@@ -21,7 +21,7 @@ No: renames, formatting, bug fixes, anything obvious from the code or a one-line
 
 - Files: `docs/adr/NNNN-short-title.md`, numbered, never renumbered. Keep a one-line index in `docs/adr/README.md`.
 - Immutable once accepted: to change a decision, write a new ADR and mark the old one `Superseded by NNNN`.
-- Keep it to one page. Link specs (`.kiro/specs/<feature>/design.md`), issues and PRs.
+- Keep it to one page. Link specs (for example `docs/specs/<feature>/design.md`), issues and PRs.
 
 ## Template (MADR-style)
 
